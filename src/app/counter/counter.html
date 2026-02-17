@@ -1,0 +1,15 @@
+<div class="fluid-container">
+  <h2>Counter: {{counter}}</h2>
+  <button (click)="increment()">Increment</button>
+  <button (click)="decrement()">Decrement</button>
+  <div>
+    <div [ngSwitch]="getCounterStatus()">
+      <p *ngSwitchCase="'positive'" [ngStyle]="{color:'green'}">The counter is
+        positive</p>
+      <p *ngSwitchCase="'neutral'" [ngStyle]="{color:'grey'}">The counter is
+        neutral</p>
+      <p *ngSwitchCase="'negative'" [ngStyle]="{color:'red'}">The counter is
+        negative</p>
+    </div>
+  </div>
+</div>
